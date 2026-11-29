@@ -87,7 +87,6 @@ world-pdf-converter/
 | Python | 3.8+ | Programlama dili |
 | Tkinter | Built-in | GUI Framework |
 | docx2pdf | 0.1.8 | DOCX → PDF dönüştürme |
-| python-docx | 0.8.11 | Word dosyası işleme |
 | Microsoft Word / LibreOffice | Kurulu | Dönüştürme backend'i |
 
 ### Dönüştürme Süreci
